@@ -1,0 +1,5 @@
+/home/victor-richtmann/projects/Halloween/Haloween/.utmp/RelWithDebInfo/3e584g3v/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/victor-richtmann/projects/Halloween/Haloween/.utmp/RelWithDebInfo/3e584g3v/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/victor-richtmann/projects/Halloween/Haloween/.utmp/RelWithDebInfo/3e584g3v/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/victor-richtmann/projects/Halloween/Haloween/.utmp/RelWithDebInfo/3e584g3v/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/victor-richtmann/projects/Halloween/Haloween/.utmp/RelWithDebInfo/3e584g3v/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

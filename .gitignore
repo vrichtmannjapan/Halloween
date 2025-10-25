@@ -1,0 +1,98 @@
+# ===== Unity padrão =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ===== Cache e dados de sistema =====
+MemoryCaptures/
+Recordings/
+sysinfo.txt
+
+# ===== Dados de Player =====
+*.pidb
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ===== VSCode =====
+.vscode/
+.history/
+.vs/
+
+# ===== Rider =====
+.idea/
+*.sln.iml
+
+# ===== Autogerados pelo Unity =====
+ExportedObj/
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.ipa
+
+# ===== Crash Reports =====
+crashlytics-build.properties
+
+# ===== Plataformas =====
+# iOS
+DerivedData/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata/
+Pods/
+
+# Android
+.gradle/
+*.gradle
+*.apk
+*.aab
+local.properties
+
+# ===== Asset Store =====
+Assets/AssetStoreTools*
+
+# ===== TextMesh Pro =====
+Assets/TextMesh Pro/Examples & Extras/
+
+# ===== Addressables =====
+/ServerData/
+/Assets/AddressableAssetsData/*/*.bin*
+
+# ===== Build Reports =====
+/BuildReports/
+
+# ===== Collaborate (antigo sistema da Unity) =====
+/Collab/
+
+# ===== JetBrains Rider cache =====
+.idea/
+*.sln.iml
+
+# ===== Cache de Lightmaps e GI =====
+/LightingData.asset
+/Lightmap-*
+/ReflectionProbe-*
+/GICache/
+
+# ===== Outros =====
+*.stackdump
+*.log
+*.orig
+*.diff
+.DS_Store
+Thumbs.db
+
