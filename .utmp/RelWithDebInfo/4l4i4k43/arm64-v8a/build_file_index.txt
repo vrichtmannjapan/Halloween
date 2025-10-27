@@ -1,0 +1,2 @@
+/home/victor-richtmann/projects/Halloween/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt
+/home/victor-richtmann/projects/Halloween/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt

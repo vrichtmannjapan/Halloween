@@ -17,13 +17,21 @@ public class Child : MonoBehaviour
             Candy candyScript = candy.GetComponent<Candy>();
             if (candyScript != null)
             {
-                if (LikesCandy(candyScript.candyType))
+                if (LikesCandy(candyScript.candyType) && !candyScript.isHitted)
                 {
+                    candyScript.isHitted = true;
                     Animator animator = GetComponentInChildren<Animator>();
                     if (animator != null)
                     {
                         animator.SetBool("eat", true);
                     }
+
+                    GameObject childScore = Resources.Load<GameObject>("childrens/child_score");
+                    Vector3 pos = new Vector3(transform.parent.position.x - 0.3f, transform.parent.position.y + 1.6f, transform.parent.position.z);
+                    Instantiate(childScore, pos, Quaternion.identity, spawner.transform);
+
+                    spawner.currentScore += 200;
+                    spawner.scoreText.text = spawner.currentScore.ToString();
                     // EatCandy();
                     // Destroy(candy);
                 }

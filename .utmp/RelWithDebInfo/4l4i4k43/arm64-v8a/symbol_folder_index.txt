@@ -1,0 +1,1 @@
+/home/victor-richtmann/projects/Halloween/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4l4i4k43/obj/arm64-v8a

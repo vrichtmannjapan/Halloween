@@ -1,16 +1,20 @@
 using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 
 public class ChildSpawner : MonoBehaviour
 {
     [SerializeField] private GameObject[] enemyPrefab;
     [SerializeField] private GameObject[] spawnPoints;
+    public TextMeshProUGUI scoreText;
+
     private List<GameObject> spawnedEnemies = new List<GameObject>();
     private float childSpawnChangeTime = 0.5f;
     private float spawnInterval = 5f;
     private int houseLevel = 0;
     private int spawTimer = 5;
+    public int currentScore = 0;
 
     private bool isSpawning = false;
 

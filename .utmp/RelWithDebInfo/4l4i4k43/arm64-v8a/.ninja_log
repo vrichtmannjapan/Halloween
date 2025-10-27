@@ -1,0 +1,10 @@
+# ninja log v5
+9	2980	1761441100486407058	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	452706495c370bb6
+5	3497	1761441100989327335	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	3d83c04d7546f013
+0	3910	1761441101427618165	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	3fcdbe0f65b931c9
+9	3925	1761441101402617356	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	20dd6e88bd8a457e
+3	4147	1761441101669746687	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	e7538ac6b6f8a8bc
+2	4362	1761441101886452470	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1c71340902aec257
+4	4848	1761441102367244248	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	b09792445418b7a3
+0	5141	1761441102655083926	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	9449c85ff8e678c0
+5141	5218	1761441102757661047	/home/victor-richtmann/projects/Halloween/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4l4i4k43/obj/arm64-v8a/libgame.so	6a86d75a00b7dc23

@@ -20,19 +20,22 @@ public class Spaw : MonoBehaviour
         Child child = currentSpaw.GetComponentInChildren<Child>();
 
         int nextIndex = checkNextSpawFree(currentSpaw, spawPoints);
-        GameObject nextSpaw = spawPoints[nextIndex];
-
-        if(child != null && childObject != null && nextSpaw.transform.childCount == 0)
+        if(nextIndex >= 0)
         {
-            Spaw spawData = nextSpaw.GetComponent<Spaw>();
-            float nextSpawScale = spawData != null ? spawData.scale : 1f;
+             GameObject nextSpaw = spawPoints[nextIndex];
 
-            childObject.transform.SetParent(nextSpaw.transform);
-            childObject.transform.localPosition = Vector3.zero;
-            childObject.transform.localScale = new Vector3(nextSpawScale, nextSpawScale, nextSpawScale);
+            if(child != null && childObject != null && nextSpaw.transform.childCount == 0)
+            {
+                Spaw spawData = nextSpaw.GetComponent<Spaw>();
+                float nextSpawScale = spawData != null ? spawData.scale : 1f;
 
-            if(nextIndex > 2){
-                StartCoroutine(ChangeChildSpawner(timer, nextSpaw, spawPoints));
+                childObject.transform.SetParent(nextSpaw.transform);
+                childObject.transform.localPosition = Vector3.zero;
+                childObject.transform.localScale = new Vector3(nextSpawScale, nextSpawScale, nextSpawScale);
+
+                if(nextIndex > 2){
+                    StartCoroutine(ChangeChildSpawner(timer, nextSpaw, spawPoints));
+                }
             }
         }
     }
@@ -50,6 +53,16 @@ public class Spaw : MonoBehaviour
                         nextIndex = i - 1;
                     }else{
                         int firstFrontIndex = checkFrontSpawFree(spawPoints);
+
+                        if(firstFrontIndex <= 2 && firstFrontIndex != -1){
+                            GameObject childAnimator = currentSpaw.transform.GetChild(0).gameObject;
+                            Animator animator = childAnimator.GetComponentInChildren<Animator>();
+                            if (animator != null)
+                            {
+                                animator.SetBool("standby", true);
+                            }
+                        }
+
                         return firstFrontIndex;
                     }
                     return nextIndex;
@@ -73,6 +86,6 @@ public class Spaw : MonoBehaviour
            }
         }
 
-        return 0;
+        return -1;
     }
 }
